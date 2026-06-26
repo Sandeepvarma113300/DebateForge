@@ -3,7 +3,7 @@ fastapi==0.115.12
 uvicorn==0.34.0
 starlette==0.46.2
 pydantic==2.11.4
-pydantic_core==2.33.2
+pydantic_core==2.47.0
 
 # NLP — lightweight (no PyTorch/torch dependency)
 spacy==3.8.4
